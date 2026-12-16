@@ -2,6 +2,8 @@
 
 BookTrackr is a Vue 3 demo application for keeping tabs on the books you want to read, are currently reading, or have already finished. It showcases modern Vue patterns including Pinia stores, composables, lazy routed pages, and a responsive UI with light/dark theming.
 
+This is a frontend-only demo: there is no backend. Authentication is mocked in Pinia (demo credentials below), data is seeded in-memory, and fetches use simulated latency. Data resets on page reload.
+
 ## Features
 
 - Fake authentication flow with guarded routes (demo credentials `reader` / `books`).
@@ -24,8 +26,8 @@ BookTrackr is a Vue 3 demo application for keeping tabs on the books you want to
 
 ### Prerequisites
 
-- Node.js ≥ 18.17 (recommended: latest LTS)
-- npm ≥ 9 (ships with Node LTS)
+- Node.js `^20.19.0` or `>=22.12.0` (required by Vite 7; recommended: latest LTS)
+- npm ≥ 10 (ships with Node 20/22 LTS)
 
 ### Installation
 
@@ -78,6 +80,10 @@ src/
 - Password: `books`
 
 You can change the seeded mock data in `src/composables/useBooks.ts`.
+
+## Design Document
+
+The original project brief and feature checklist live in [`docs/design-doc.md`](docs/design-doc.md).
 
 ## Contributing
 
